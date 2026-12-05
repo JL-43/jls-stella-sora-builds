@@ -5,7 +5,7 @@
 Finds strong teams from the Boss Blitz and Joint Drill top 100, works out potential priorities from
 community builds, and gives you a preset share code to paste into the game's preset Import.
 
-Fan-made. Not affiliated with the game's developers or publishers. Data comes from
+Made by [JL-43](https://github.com/JL-43). Fan-made, not affiliated with the game's developers or publishers. Data comes from
 [StellaBase](https://stella.ennead.cc); trekker pictures from StellaBase and the
 [Stella Sora wiki](https://stellasora.miraheze.org).
 

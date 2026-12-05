@@ -46,6 +46,7 @@ onMounted(async () => {
   </main>
 
   <footer>
+    Made by <a href="https://github.com/JL-43" target="_blank" rel="noopener">JL-43</a>.
     Fan-made, not affiliated with the game's developers or publishers.
     Data: <a href="https://stella.ennead.cc" target="_blank" rel="noopener">StellaBase</a> (rankings and community builds),
     fetched once a week. Pictures: StellaBase and the
