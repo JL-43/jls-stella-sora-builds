@@ -1,4 +1,4 @@
-# Stella Sora Builds
+# JL's Stella Sora Builds
 
 **Site: https://jl-43.github.io/jls-stella-sora-builds/**
 

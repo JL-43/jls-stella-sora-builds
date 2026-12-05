@@ -1558,7 +1558,7 @@ STATIC_TYPES = {
     ".ico": "image/x-icon", ".webp": "image/webp", ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8",
     ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
 }
-NOT_BUILT_PAGE = b"""<!DOCTYPE html><meta charset="utf-8"><title>Stella Sora Builds</title>
+NOT_BUILT_PAGE = b"""<!DOCTYPE html><meta charset="utf-8"><title>JL's Stella Sora Builds</title>
 <body style="font:16px/1.5 system-ui;max-width:640px;margin:60px auto;color:#2b2e4f">
 <h1 style="color:#4b5082">The browser UI isn't built yet</h1>
 <p>It's a Vue app in <code>web/</code> that needs a one-time build (Node.js required; see the README):</p>
@@ -1617,7 +1617,7 @@ def cmd_serve(a, data: Data) -> None:
 
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
     url = f"http://127.0.0.1:{a.port}/"
-    print(f"Stella Sora builds running at {url}  (Ctrl+C to stop)")
+    print(f"JL's Stella Sora Builds running at {url}  (Ctrl+C to stop)")
     if not a.no_open:
         threading.Timer(0.5, lambda: webbrowser.open(url)).start()
     try:

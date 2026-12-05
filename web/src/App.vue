@@ -25,7 +25,7 @@ onMounted(async () => {
 
 <template>
   <header>
-    <h1><span class="star">✦</span>Stella Sora <em><span>Builds</span></em></h1>
+    <h1><span class="star">✦</span>JL's Stella Sora <em><span>Builds</span></em></h1>
     <nav>
       <button v-for="t in TABS" :key="t.id" :class="{ on: store.tab === t.id }" @click="store.tab = t.id">
         <span>{{ t.label }}</span>
