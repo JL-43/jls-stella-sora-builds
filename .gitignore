@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+# StellaBase responses that are re-downloaded on every refresh anyway (they also name players).
+# Everything else in .cache/ is kept in the repo: the weekly run needs it to stay at ~3 requests.
+.cache/_api_boss-blitz-ranking_*
+.cache/_api_joint-drill-ranking_*
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+HANDOFF.md

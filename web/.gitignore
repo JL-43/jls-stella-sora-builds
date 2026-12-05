@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# Written by `python3 ss.py export` (from the committed data in ../data and ../.cache).
+public/data/
+public/img/
+# Written by `python3 tests/make_parity_fixtures.py`.
+tests/fixtures/

@@ -1,0 +1,24 @@
+{
+  "name": "stella-sora-builds-ui",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The Stella Sora Builds site (Vue 3 + Vite). Static: runs on the data files ss.py export writes.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "packageManager": "npm@11.21.3",
+  "dependencies": {
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.1",
+    "vite": "8.4.1"
+  }
+}

@@ -1,0 +1,94 @@
+# Publishes the site to GitHub Pages.
+#
+# StellaBase is called from here only, once a week: the Sunday run (or a manual run with "refresh" ticked)
+# fetches what changed, commits the new data to the repo, and publishes. Every other run (a push to main)
+# rebuilds the site from the committed data without any request to StellaBase.
+# The cron time must match WEEKLY_CRON in ss.py (the site shows the next update date from it).
+name: Site
+
+on:
+  schedule:
+    - cron: "23 0 * * 0" # Sundays 00:23 UTC
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Fetch new data from StellaBase first (please keep this to about once a week)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # commit the weekly data
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      REFRESH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Refresh data from StellaBase (weekly)
+        if: env.REFRESH == 'true'
+        run: python3 ss.py refresh
+
+      - name: Commit the new data
+        if: env.REFRESH == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data .cache roster.md roster.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Weekly data refresh $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Python tests (offline)
+        run: python3 -m unittest discover -s tests
+
+      - name: Install UI dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Browser engine gives the same answers as Python
+        run: |
+          python3 tests/make_parity_fixtures.py
+          node --test web/tests/
+
+      - name: Build the site
+        run: |
+          python3 ss.py export
+          npm --prefix web run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
