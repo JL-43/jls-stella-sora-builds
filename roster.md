@@ -1,4 +1,4 @@
-# Stella Sora roster codes (EN, 2026-12-05 09:03)
+# Stella Sora roster codes (EN, 2026-12-05 11:06)
 
 Core picks are on/off. Other picks are ranked by community priority: top third = Lv 6, middle = 5, rest = 4. Data: stella.ennead.cc rankings + community builds.
 
@@ -97,8 +97,8 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - **support1: Tilia** (101 community builds, OK)
     - core pick: Renewed Spectrum 78%, Holy Inscription 69%
     - lv6: Enemy Counter 83%, Trick Boost 81%, Knight's Seal 74%
-    - lv5: Blinding Beam 58%, Brilliant Relay 50%
-    - lv4: Knight Oath: Courage 37%, Guardian's Resolve 37%
+    - lv5: Blinding Beam 59%, Brilliant Relay 50%
+    - lv4: Knight Oath: Courage 37%, Guardian's Resolve 36%
 - **support2: Suntide Willow** (27 community builds, OK)
     - core pick: Rhythm Surge 65%, Thunderous Surf 65%
     - lv6: Balmy Surf 94%, Engulfing Tide 94%, Prismatic Bubbles 68%
@@ -236,15 +236,15 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - Code: `AAAAcgAAAHkAAACeMAazagTNaANIAMoAGAwE`
 
 - **main: Chaton** (12 community builds, OK)
-    - core pick: Meowth's Curse 80%, Reincarnation of Darkness 80%
-    - lv6: Dominant Firepower 100%, Mark of Darkness 80%, Lucky Bullet 80%
-    - lv5: Foe Annihilation 82%, Hunting Mark 74%
-    - lv4: Doom's Echo 80%, Mobile Combat 56%
+    - core pick: Meowth's Curse 78%, Reincarnation of Darkness 78%
+    - lv6: Dominant Firepower 100%, Mark of Darkness 78%, Lucky Bullet 78%
+    - lv5: Foe Annihilation 82%, Hunting Mark 72%
+    - lv4: Doom's Echo 80%, Mobile Combat 55%
 - **support1: Kaede** (6 community builds, OK)
     - core pick: Whirling Surge 100%, Wheelspin Unending 100%
     - lv6: Hexblade Overflow 100%, Sisterly Encouragement 100%
     - lv5: Amplified Spin 100%, Whirl Resonance 100%
-    - lv4: Sisterly Sanctuary 55%, Maplewoods Aflame 45%
+    - lv4: Sisterly Sanctuary 52%, Maplewoods Aflame 48%
 - **support2: Snowish Laru** (40 community builds, OK)
     - core pick: Special Ammo 100%, Fire Downpour 100%
     - lv6: Fairy Tale Rule 98%, Celebration Resumed 98%
@@ -284,18 +284,18 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - **main: Fuyuka** (53 community builds, OK)
     - core pick: Kitty Punch 99%, Multi-Shot 98%
     - lv6: Finishing Blow 99%, Combo Punch 99%, Ironfist Blow 83%
-    - lv5: Peak Performance 77%, Blast Chase 56%
+    - lv5: Peak Performance 76%, Blast Chase 56%
     - lv4: Swirling Counterattack 90%, Bold Challenge 78%
 - **support1: Snowish Laru** (40 community builds, OK)
     - core pick: Special Ammo 100%, Fire Downpour 100%
     - lv6: Fairy Tale Rule 98%, Celebration Resumed 98%
     - lv5: Two-Gun Salute 100%
-    - lv4: Toy Army 95%
+    - lv4: Toy Army 96%
 - **support2: Flora** (65 community builds, OK)
     - core pick: Ember of Tomorrow 74%, Ashes of the Past 62%
-    - lv6: Perfect Acting 94%, Foreshadowing Verification 90%
-    - lv5: Guest Performer 96%, Lethal Inferno 78%
-    - lv4: Reinforced Impression 85%, Visual Impact 66%
+    - lv6: Perfect Acting 94%, Foreshadowing Verification 91%
+    - lv5: Guest Performer 96%, Lethal Inferno 77%
+    - lv4: Reinforced Impression 84%, Visual Impact 67%
 
 ### Fuyuka
 
@@ -308,18 +308,18 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - **main: Fuyuka** (53 community builds, OK)
     - core pick: Kitty Punch 99%, Multi-Shot 98%
     - lv6: Finishing Blow 99%, Combo Punch 99%, Ironfist Blow 83%
-    - lv5: Peak Performance 77%, Blast Chase 56%
+    - lv5: Peak Performance 76%, Blast Chase 56%
     - lv4: Swirling Counterattack 90%, Bold Challenge 78%
 - **support1: Snowish Laru** (40 community builds, OK)
     - core pick: Special Ammo 100%, Fire Downpour 100%
     - lv6: Fairy Tale Rule 98%, Celebration Resumed 98%
     - lv5: Two-Gun Salute 100%
-    - lv4: Toy Army 95%
+    - lv4: Toy Army 96%
 - **support2: Flora** (65 community builds, OK)
     - core pick: Ember of Tomorrow 74%, Ashes of the Past 62%
-    - lv6: Perfect Acting 94%, Foreshadowing Verification 90%
-    - lv5: Guest Performer 96%, Lethal Inferno 78%
-    - lv4: Reinforced Impression 85%, Visual Impact 66%
+    - lv6: Perfect Acting 94%, Foreshadowing Verification 91%
+    - lv5: Guest Performer 96%, Lethal Inferno 77%
+    - lv4: Reinforced Impression 84%, Visual Impact 67%
 
 ### Kaede (as support)
 
@@ -330,15 +330,15 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - Code: `AAAAcgAAAHkAAACeMAazagTNaANIAMoAGAwE`
 
 - **main: Chaton** (12 community builds, OK)
-    - core pick: Meowth's Curse 80%, Reincarnation of Darkness 80%
-    - lv6: Dominant Firepower 100%, Mark of Darkness 80%, Lucky Bullet 80%
-    - lv5: Foe Annihilation 82%, Hunting Mark 74%
-    - lv4: Doom's Echo 80%, Mobile Combat 56%
+    - core pick: Meowth's Curse 78%, Reincarnation of Darkness 78%
+    - lv6: Dominant Firepower 100%, Mark of Darkness 78%, Lucky Bullet 78%
+    - lv5: Foe Annihilation 82%, Hunting Mark 72%
+    - lv4: Doom's Echo 80%, Mobile Combat 55%
 - **support1: Kaede** (6 community builds, OK)
     - core pick: Whirling Surge 100%, Wheelspin Unending 100%
     - lv6: Hexblade Overflow 100%, Sisterly Encouragement 100%
     - lv5: Amplified Spin 100%, Whirl Resonance 100%
-    - lv4: Sisterly Sanctuary 55%, Maplewoods Aflame 45%
+    - lv4: Sisterly Sanctuary 52%, Maplewoods Aflame 48%
 - **support2: Snowish Laru** (40 community builds, OK)
     - core pick: Special Ammo 100%, Fire Downpour 100%
     - lv6: Fairy Tale Rule 98%, Celebration Resumed 98%
@@ -355,7 +355,7 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - **main: Fuyuka** (53 community builds, OK)
     - core pick: Kitty Punch 99%, Multi-Shot 97%
     - lv6: Finishing Blow 99%, Combo Punch 98%, Ironfist Blow 82%
-    - lv5: Peak Performance 75%, Blast Chase 57%
+    - lv5: Peak Performance 74%, Blast Chase 57%
     - lv4: Swirling Counterattack 89%, Bold Challenge 76%
 - **support1: Kasimira** (7 community builds, OK)
     - core pick: Heated Battle 89%, Area Bombardment 51%
@@ -363,7 +363,7 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - lv5: Army Breaker 78%, Weakness Mark 54%
     - lv4: Gradual Heat-Up 38%
 - **support2: Flora** (65 community builds, OK)
-    - core pick: Ember of Tomorrow 75%, Ashes of the Past 61%
+    - core pick: Ember of Tomorrow 75%, Ashes of the Past 62%
     - lv6: Perfect Acting 93%, Foreshadowing Verification 90%
     - lv5: Guest Performer 95%, Lethal Inferno 75%
     - lv4: Reinforced Impression 83%, Visual Impact 69%
@@ -379,18 +379,18 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - **main: Fuyuka** (53 community builds, OK)
     - core pick: Kitty Punch 99%, Multi-Shot 98%
     - lv6: Finishing Blow 99%, Combo Punch 99%, Ironfist Blow 83%
-    - lv5: Peak Performance 77%, Blast Chase 56%
+    - lv5: Peak Performance 76%, Blast Chase 56%
     - lv4: Swirling Counterattack 90%, Bold Challenge 78%
 - **support1: Snowish Laru** (40 community builds, OK)
     - core pick: Special Ammo 100%, Fire Downpour 100%
     - lv6: Fairy Tale Rule 98%, Celebration Resumed 98%
     - lv5: Two-Gun Salute 100%
-    - lv4: Toy Army 95%
+    - lv4: Toy Army 96%
 - **support2: Flora** (65 community builds, OK)
     - core pick: Ember of Tomorrow 74%, Ashes of the Past 62%
-    - lv6: Perfect Acting 94%, Foreshadowing Verification 90%
-    - lv5: Guest Performer 96%, Lethal Inferno 78%
-    - lv4: Reinforced Impression 85%, Visual Impact 66%
+    - lv6: Perfect Acting 94%, Foreshadowing Verification 91%
+    - lv5: Guest Performer 96%, Lethal Inferno 77%
+    - lv4: Reinforced Impression 84%, Visual Impact 67%
 
 
 ## Lux
@@ -413,12 +413,12 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - core pick: Radiance Blade: Twin Shadow 92%, Radiance Blade: Firefly 89%
     - lv6: Domain of Purity 100%, Stellar Crash 90%
     - lv5: Lightforged Blade 86%, Blade of Falling Petals 75%
-    - lv4: Sanctuary of Light 59%
+    - lv4: Sanctuary of Light 60%
 - **support2: Tilia** (101 community builds, OK)
     - core pick: Renewed Spectrum 82%, Holy Inscription 69%
     - lv6: Enemy Counter 89%, Trick Boost 82%
     - lv5: Knight's Seal 80%, Blinding Beam 60%
-    - lv4: Revealed Flaw 40%, Brilliant Relay 40%
+    - lv4: Revealed Flaw 41%, Brilliant Relay 40%
 
 ### Firstlight Noya
 
@@ -438,12 +438,12 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - core pick: Radiance Blade: Twin Shadow 92%, Radiance Blade: Firefly 89%
     - lv6: Domain of Purity 100%, Stellar Crash 90%
     - lv5: Lightforged Blade 86%, Blade of Falling Petals 75%
-    - lv4: Sanctuary of Light 59%
+    - lv4: Sanctuary of Light 60%
 - **support2: Tilia** (101 community builds, OK)
     - core pick: Renewed Spectrum 82%, Holy Inscription 69%
     - lv6: Enemy Counter 89%, Trick Boost 82%
     - lv5: Knight's Seal 80%, Blinding Beam 60%
-    - lv4: Revealed Flaw 40%, Brilliant Relay 40%
+    - lv4: Revealed Flaw 41%, Brilliant Relay 40%
 
 ### Jinglin
 
@@ -467,7 +467,7 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - core pick: Renewed Spectrum 81%, Holy Inscription 71%
     - lv6: Enemy Counter 87%, Trick Boost 82%
     - lv5: Knight's Seal 77%, Blinding Beam 61%
-    - lv4: Brilliant Relay 47%, Revealed Flaw 36%
+    - lv4: Brilliant Relay 47%, Revealed Flaw 37%
 
 ### Laru
 
@@ -489,8 +489,8 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - **support2: Tilia** (101 community builds, OK)
     - core pick: Renewed Spectrum 78%, Holy Inscription 69%
     - lv6: Enemy Counter 85%, Trick Boost 81%, Knight's Seal 75%
-    - lv5: Blinding Beam 59%, Brilliant Relay 51%
-    - lv4: Knight Oath: Courage 36%, Guardian's Resolve 36%
+    - lv5: Blinding Beam 59%, Brilliant Relay 50%
+    - lv4: Knight Oath: Courage 36%, Guardian's Resolve 35%
 
 ### Minova
 
@@ -498,7 +498,7 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
 - Evidence: 3 community builds
 - Potential confidence: OK
 - Discs: main: Midnight Mayhem, Seed Alike, Summer Sanctuary; sub: Stellar Destination
-- Code: `AAAAhAAAAHMAAABrOwXaAADLqBAMAM11sGAE`
+- Code: `AAAAhAAAAHMAAABrOwXaAADLqBAMAM11gGAE`
 
 - **main: Minova** (3 community builds, OK)
     - core pick: Board Tricks 100%, No Respite 67%
@@ -509,12 +509,12 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - core pick: Radiance Blade: Twin Shadow 89%, Radiance Blade: Firefly 87%
     - lv6: Domain of Purity 100%, Stellar Crash 87%
     - lv5: Lightforged Blade 85%, Blade of Falling Petals 69%
-    - lv4: Sanctuary of Light 54%
+    - lv4: Sanctuary of Light 55%
 - **support2: Tilia** (101 community builds, OK)
     - core pick: Renewed Spectrum 76%, Holy Inscription 74%
     - lv6: Enemy Counter 88%, Trick Boost 80%, Knight's Seal 78%
-    - lv5: Blinding Beam 59%, Brilliant Relay 51%, Revealed Flaw 35%
-    - lv4: Knight Oath: Courage 36%, Guardian's Resolve 35%
+    - lv5: Blinding Beam 60%, Brilliant Relay 50%
+    - lv4: Revealed Flaw 36%, Knight Oath: Courage 36%
 
 ### Shia
 
@@ -535,7 +535,7 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - lv5: Perfect Arc 78%, Three Base Hit 77%
     - lv4: Ashwind's Wrath 59%
 - **support2: Tilia** (101 community builds, OK)
-    - core pick: Holy Inscription 73%, Renewed Spectrum 70%
+    - core pick: Holy Inscription 73%, Renewed Spectrum 71%
     - lv6: Enemy Counter 87%, Knight's Seal 78%, Trick Boost 77%
     - lv5: Brilliant Relay 58%, Blinding Beam 55%
     - lv4: Guardian's Resolve 43%, Knight Oath: Courage 43%
@@ -629,9 +629,9 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - lv5: Wily Wonder 94%, Touch of Nature 93%
     - lv4: Rocket Cart 90%, Swiftstep 46%
 - **support1: Springseek Coronis** (27 community builds, OK)
-    - core pick: Essence Extraction 100%, Lasting Aftertaste 92%
+    - core pick: Essence Extraction 100%, Lasting Aftertaste 93%
     - lv6: Symptom Sight 100%, Aromatic Room 100%
-    - lv5: Terra Chorus 77%
+    - lv5: Terra Chorus 78%
     - lv4: Lingering Grace 42%
 - **support2: Gerie** (35 community builds, OK)
     - core pick: Sin-Bound Echo 100%, Deeper into Sin 57%
@@ -843,7 +843,7 @@ Core picks are on/off. Other picks are ranked by community priority: top third =
     - lv5: Quick Nightfall 100%, Shadow Brightening 62%, Night Dash 62%, Cursed Screech 38%
     - lv4: Lingering Grudge: Demon Barrier 62%, Lingering Grudge: Onslaught 38%, Darkness Devourer 38%
 - **support1: Chixia** (25 community builds, OK)
-    - core pick: Crimson Dragon: Convergence 90%, Crimson Dragon: Chant 88%
+    - core pick: Crimson Dragon: Convergence 90%, Crimson Dragon: Chant 89%
     - lv6: Ink Sigil: Horn Call 94%, Sigil Unleashed: Flame Glow 87%
     - lv5: Ink Sigil: Ambush 100%, Ink Sigil: Barrier Construct 91%
     - lv4: Prayer of Raging Flame 88%
